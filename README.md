@@ -11,6 +11,8 @@
 ![JavaScript](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?logo=javascript&logoColor=black)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+[🌐 Open the App](https://handlevault-official.github.io/crisp-mission-gate/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
+
 </div>
 
 ---
