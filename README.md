@@ -2,6 +2,11 @@
 
 <img src="./assets/crisp-mission-gate.png" alt="Cyberpunk classified dossier with a TOP SECRET stamp, an agent ID badge and a mission target card" width="700" />
 
+<details>
+<summary></summary>
+
+<br />
+
 # 🕵️‍♂️ Crisp Mission Gate
 
 **An interactive, high-end tactical briefing and top-secret classified dossier portal designed to deliver secure, immersive, and classified micro-interactions.**
@@ -13,13 +18,13 @@
 
 [🌐 Open the App](https://handlevault-official.github.io/crisp-mission-gate/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
-</div>
-
 ---
+
+<div align="left">
 
 Part of the **Crisp Suite** ecosystem, built for modern, aesthetic, and memorable web apps.
 
-## 🌟 Key Features
+### 🌟 Key Features
 
 - 📁 **Classified Dossier Envelope:** Cyberpunk tactical theme with a "TOP SECRET" stamp and smooth decryption/folding animations.
 - 🛂 **Tactical Screening Gate:** Guides users through a multi-stage security clearance process (Agent Alias, Password, Security Tier Level, Operation Target).
@@ -27,7 +32,7 @@ Part of the **Crisp Suite** ecosystem, built for modern, aesthetic, and memorabl
 - 🎫 **Operational Briefing Pass:** Generates a secure clearance ticket with custom codes and mission action buttons (*"Accept Mission 🎯"* or *"Abort ⚠️"*).
 - ⚡ **Zero Backend / 100% Static:** Built with pure HTML, CSS, and Vanilla JavaScript. Fast, lightweight, and ready for instant deployment on **GitHub Pages**.
 
-## 🚀 Tech Stack
+### 🚀 Tech Stack
 
 | Layer | Technology |
 | --- | --- |
@@ -36,20 +41,16 @@ Part of the **Crisp Suite** ecosystem, built for modern, aesthetic, and memorabl
 | Logic | Vanilla JavaScript (DOM manipulation, step-state handlers) |
 | Hosting | GitHub Pages |
 
-## 💻 Quick Setup & Deployment
-
-1. Clone or download this repository.
-2. Make sure `index.html`, `manifest.json`, `.gitignore`, `LICENSE` and `README.md` are in the root directory.
-3. Push to your GitHub repository and enable **GitHub Pages**.
-
-## 🛡️ License
+### 🛡️ License
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
+</div>
+
 ---
 
-<div align="center">
-
 *Built with precision by the Crisp Suite team.*
+
+</details>
 
 </div>
